@@ -35,25 +35,7 @@ The monitoring environment consists of the following components:
 | Grafana | Queries and visualizes metrics collected by Prometheus |
 | Helm | Manages Kubernetes application deployments using charts |
 
-### Architecture Diagram
 
-```mermaid
-flowchart TB
-    subgraph K3d["K3d Kubernetes Cluster"]
-        subgraph Monitoring["Monitoring Namespace"]
-            NE["Node Exporter"]
-            KSM["Kube State Metrics"]
-            P["Prometheus Server"]
-            G["Grafana"]
-        end
-    end
-
-    NE -->|"Node metrics"| P
-    KSM -->|"Kubernetes object metrics"| P
-    P -->|"PromQL queries"| G
-
-    U["User / Browser"] -->|"Port Forwarding"| G
-```
 
 ### Monitoring Workflow
 
@@ -82,10 +64,8 @@ The lab was implemented using GitHub Codespaces.
 | Monitoring tool | Prometheus |
 | Visualization tool | Grafana |
 
-<img width="975" height="477" alt="image" src="https://github.com/user-attachments/assets/6c9d24ba-fc66-43e9-a1d9-14c09a8ad1e5" />
+<img width="975" height="595" alt="image" src="https://github.com/user-attachments/assets/bea0e17a-13ea-4c85-a330-80b8ac3572dc" />
 
-
-<img width="975" height="357" alt="image" src="https://github.com/user-attachments/assets/5af2b47b-fbfd-43f7-90f7-ae883e028a9c" />
 
 
 
@@ -155,6 +135,10 @@ kubectl get pods -A
 
 Wait until the required Kubernetes system pods reach the Running state.
 
+<img width="975" height="419" alt="image" src="https://github.com/user-attachments/assets/a332855b-51cc-4961-b8a1-12bedfdab084" />
+
+
+
 ## 5. Helm Repository Configuration
 
 Helm is a Kubernetes package manager that simplifies application deployment through reusable charts and configurable values files.
@@ -182,6 +166,10 @@ Verify the repositories:
 ```bash
 helm repo list
 ```
+
+
+<img width="975" height="598" alt="image" src="https://github.com/user-attachments/assets/2c819032-12e2-4140-9e24-f00ff013fbd8" />
+
 
 ### Step 4: Create the Monitoring Namespace
 
@@ -266,7 +254,7 @@ Explanation:
 - `--values`: Applies the custom configuration.
 
 
-<img width="975" height="349" alt="image" src="https://github.com/user-attachments/assets/377aa922-865b-4cf3-bb1a-f1bf40c5df1f" />
+
 
 
 
