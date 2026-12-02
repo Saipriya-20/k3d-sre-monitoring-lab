@@ -279,7 +279,7 @@ kubectl get svc -n monitoring
 
 The Prometheus server service is exposed internally using ClusterIP on port 80.
 
-<img width="975" height="399" alt="image" src="https://github.com/user-attachments/assets/a8f4843c-8b8f-4c22-88cd-21049a619ec8" />
+<img width="975" height="366" alt="image" src="https://github.com/user-attachments/assets/b0c8fa2a-7a0a-46de-b645-266eabd0f605" />
 
 
 
@@ -298,8 +298,6 @@ Verify it using:
 ```bash
 kubectl get daemonsets -n monitoring
 ```
-
-<img width="975" height="146" alt="image" src="https://github.com/user-attachments/assets/b479759b-535a-4f87-8188-b5103cd0958c" />
 
 
 
@@ -425,8 +423,8 @@ kubectl get svc -n monitoring
 
 Grafana is exposed internally using a ClusterIP service on port 80.
 
-<img width="975" height="337" alt="image" src="https://github.com/user-attachments/assets/749d1eba-8c9e-4e0a-803f-e314d1f04ef7" />
 
+<img width="975" height="702" alt="image" src="https://github.com/user-attachments/assets/bb995853-169a-490b-82a6-a934d4208f3e" />
 
 
 
@@ -442,7 +440,6 @@ kubectl port-forward -n monitoring svc/grafana 3000:80
 
 This forwards local port 3000 to port 80 of the Grafana Kubernetes Service.
 
-<img width="975" height="183" alt="image" src="https://github.com/user-attachments/assets/c8a5bbd3-f37d-4a1c-9a30-1c2e22948ec4" />
 
 
 
@@ -693,8 +690,3 @@ The project also provided practical experience with Kubernetes deployments, serv
 
 **The final outcome is a working Prometheus and Grafana monitoring environment running inside a K3d Kubernetes cluster.**
 
----
-
-**Repository:** [k3d-sre-monitoring-lab](https://github.com/SaiKumar7596/k3d-sre-monitoring-lab)
-
-**Tools:** K3d | K3s | Kubernetes | Helm | Prometheus | Node Exporter | Kube State Metrics | Grafana | GitHub Codespaces
